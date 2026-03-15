@@ -1,0 +1,16 @@
+flask
+flask-cors
+firebase-admin
+pandas
+scikit-learn
+geopy
+numpy
+requests
+opencv-python
+ultralytics
+torch
+torchvision
+osmnx
+shapely
+python-dotenv
+schedule

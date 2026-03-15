@@ -1,0 +1,18 @@
+# Sensitive local configuration
+final_pot/.env
+final_pot/backend/firebase_key.json
+**/.env
+**/.env.local
+**/.env.*
+
+# Python cache/build artifacts
+**/__pycache__/
+**/*.pyc
+
+# Frontend build and dependency artifacts
+**/node_modules/
+**/dist/
+
+# Runtime/generated data
+final_pot/cache/
+final_pot/data/verification_images/

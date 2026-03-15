@@ -1,0 +1,19 @@
+{
+  "pythonVersion": "3.11",
+  "pythonPlatform": "Windows",
+  "venvPath": "C:/Users/mreen/AppData/Local/Programs/Python/Python311",
+  "pythonPath": "C:/Users/mreen/AppData/Local/Programs/Python/Python311/python.exe",
+  "include": [
+    "backend",
+    "ai",
+    "utils"
+  ],
+  "extraPaths": [
+    ".",
+    "C:/Users/mreen/AppData/Local/Programs/Python/Python311/Lib/site-packages"
+  ],
+  "typeCheckingMode": "basic",
+  "useLibraryCodeForTypes": true,
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none"
+}
